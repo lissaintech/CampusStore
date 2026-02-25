@@ -1,0 +1,116 @@
+<!--
+File: checkout.html
+Purpose: Checkout page for CampusStore
+Features:
+- User details form
+- Order summary
+- Total calculation
+- JS validation
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout - CampusStore</title>
+
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+
+
+</head>
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <h2 class="logo">CampusStore Checkout</h2>
+
+    <a href="index.html">
+
+        <button>← Back to Store</button>
+
+    </a>
+
+</nav>
+
+
+<!-- ================= CHECKOUT SECTION ================= -->
+
+<section style="padding: 20px;">
+
+
+    <h2>Checkout</h2>
+
+
+    <!-- FORM -->
+
+    <form id="checkoutForm">
+
+
+        <label>Full Name</label>
+
+        <input type="text" id="name" required>
+
+
+        <label>Email</label>
+
+        <input type="email" id="email" required>
+
+
+        <label>Address</label>
+
+        <input type="text" id="address" required>
+
+
+        <label>Card Number</label>
+
+        <input type="text" id="card" maxlength="16" required>
+
+
+        <button type="submit" class="checkout-btn">
+            Place Order
+        </button>
+
+
+    </form>
+
+
+    <!-- ORDER SUMMARY -->
+
+    <h3>Order Summary</h3>
+
+    <div id="orderSummary"></div>
+
+
+    <p>
+
+        Total: ₹<span id="orderTotal">0</span>
+
+    </p>
+
+
+</section>
+
+
+<!-- JS -->
+
+<script src="js/data.js"></script>
+
+<script src="js/cart.js"></script>
+
+<script src="js/ui.js"></script>
+
+<script src="js/checkout.js"></script>
+
+
+</body>
+</html>

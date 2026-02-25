@@ -1,0 +1,113 @@
+/*
+File: css/responsive.css
+Purpose: Makes CampusStore responsive for tablet and mobile
+Handles grid layout, navbar, filters, drawers
+*/
+
+
+/* ================= TABLET VIEW ================= */
+
+@media (max-width: 1024px) {
+
+    .product-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    .nav-center input {
+
+        width: 200px;
+
+    }
+
+
+}
+
+
+/* ================= MOBILE VIEW ================= */
+
+@media (max-width: 600px) {
+
+
+    /* Navbar stacking */
+    .navbar {
+
+        flex-direction: column;
+
+        gap: 10px;
+
+    }
+
+
+    .nav-center input {
+
+        width: 100%;
+
+    }
+
+
+    /* Single column grid */
+    .product-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    /* Filters stacking */
+    .filters {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+
+    .category-filters {
+
+        flex-wrap: wrap;
+
+    }
+
+
+    /* Drawer full width */
+    .drawer {
+
+        width: 100%;
+
+    }
+
+
+    /* Modal smaller */
+    .modal-content {
+
+        width: 90%;
+
+    }
+
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+
+        font-size: 22px;
+
+    }
+
+
+    .hero p {
+
+        font-size: 14px;
+
+    }
+
+
+}

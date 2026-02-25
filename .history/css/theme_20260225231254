@@ -1,0 +1,72 @@
+/*
+File: css/theme.css
+Purpose: Defines light and dark theme colors using CSS variables
+Dark mode works by adding class="dark" to body
+*/
+
+/* ================= LIGHT THEME (DEFAULT) ================= */
+
+:root {
+
+    --bg-color: #f5f7fa;
+
+    --text-color: #1e293b;
+
+    --card-bg: #ffffff;
+
+    --primary-color: #2563eb;
+
+    --border-color: #e2e8f0;
+
+}
+
+
+/* ================= DARK THEME ================= */
+
+body.dark {
+
+    --bg-color: #0f172a;
+
+    --text-color: #e2e8f0;
+
+    --card-bg: #1e293b;
+
+    --primary-color: #3b82f6;
+
+    --border-color: #334155;
+
+}
+
+
+/* ================= SMOOTH TRANSITIONS ================= */
+
+body,
+.navbar,
+.product-card,
+.drawer,
+.modal-content,
+button,
+input {
+
+    transition: background-color 0.3s, color 0.3s;
+
+}
+
+
+/* ================= INPUT + BUTTON DARK MODE FIX ================= */
+
+input {
+
+    background-color: var(--card-bg);
+
+    color: var(--text-color);
+
+    border: 1px solid var(--border-color);
+
+}
+
+button {
+
+    color: var(--text-color);
+
+}
